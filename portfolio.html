@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bartosz Witas - Official Website</title>
+    <link href="dist/css/lightbox.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;500;700&display=swap" rel="stylesheet">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <link rel="stylesheet" href="https://use.typekit.net/zcc6bup.css">
+    <link rel="shortcut icon" type="image/png" href="img/favicon.png" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="pattern">
+        <div class="white-shadow">
+            <div id="activeOpenContact">
+                <div id="contactOpen" class="contact-open">
+                    <!-- open form button -->
+                    <div class="contact-line"></div>
+                    <div class="contact-btn">contact</div>
+                    <div class="contact-arrow-down"></div>
+                </div>
+            </div>
+            <div id="activeForm" class="active">
+                <div id="contactOpenForm" class="contact-open-form">
+                    <!-- open/close form id -->
+                    <div id="send_form_status"></div>
+                    <div class="close-form">
+                        <button class="button-close">x</button> <!-- close form button -->
+                        <p class="info-text">please fill all fields and press send</p>
+                    </div>
+                    <div class="all-form">
+
+                        <form name="form" method="post" action="/send_form.php" id="contact_form">
+                            <div><label for="name"></label></div>
+                            <div><input type="text" name="name" id="name" value="name" class="formField" /></div>
+                            <div><label for="subject"></label></div>
+                            <div><input type="text" name="subject" id="subject" value="subject" class="formField" />
+                            </div>
+                            <div><label for="email"></label></div>
+                            <div><input type="text" name="email" id="email" value="email" class="formField" /></div>
+                            <div><label for="message"></label></div>
+                            <div><textarea name="message" id="message" class="formField"></textarea>
+                            </div>
+                            <div><button id="sendBtn">send</button></div>
+                        </form>
+                        <div class="contact-email">
+                            <div></div>
+                            <p>or<span>email: info@bartoszwitas.pl</span></p>
+                            <div></div>
+                        </div>
+                    </div>
+                    <div id="contactOpenClose" class="contact-open-close">
+                        <!-- close form button -->
+                        <div class="contact-arrow-up"></div>
+                        <div class="contact-btn-close">contact</div>
+                        <div class="contact-line-close"></div>
+                    </div>
+                </div>
+            </div>
+            <section id="gallery" class="last-works">
+                <!-- open/close last works id -->
+                <div class="last-works-title"><img src="img/lastworks.png"></div>
+                <div class="all-works">
+                    <div class="work">
+                        <a data-lightbox="image-1" data-title="Website Forum-Forex" href="img/forum-forex.jpg"><img src="img/forum-forex.jpg"></a>
+                    </div>
+                    <div class="work">
+                        <a data-lightbox="image-1" data-title="Product catalog 4Homespace" href="img/catalog_4homespace.jpg"><img src="img/catalog_4homespace.jpg"></a>
+                    </div>
+                    <div class="work">
+                        <a data-lightbox="image-1" data-title="Website Nanos Gaming" href="img/nanos_gaming.png"><img src="img/nanos_gaming.png"></a>
+                    </div>
+                    <div class="work">
+                        <a data-lightbox="image-1" data-title="Website Mountains Gaming" href="img/mountains.jpg"><img src="img/mountains.jpg"></a>
+                    </div>
+                    <div class="work">
+                        <a data-lightbox="image-1" data-title="Logo inco group" href="img/inco_group.jpg"><img src="img/inco_group.jpg"></a>
+                    </div>
+                </div>
+                <div class="under-button">
+                    <a title="more works" href="https://behance.net/witasbartosz"><button>show more</button></a>
+                </div>
+
+            </section>
+            <nav>
+                <ul>
+                    <a class="navi" href="/">home</a>
+                    <a class="navi" href="/about">about me</a>
+                    <a class="navi" href="/portfolio">portfolio</a>
+                </ul>
+            </nav>
+        </div>
+    </div><!-- end pattern -->
+    <script src="dist/js/lightbox.min.js"></script>
+    <script src="js/jQuery.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
